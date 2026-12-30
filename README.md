@@ -73,12 +73,12 @@ Bold marks the better of each pair (Table 3 of the paper). Results are averaged 
 <table>
   <thead>
     <tr>
-      <th rowspan="2" align="left">Model</th>
+      <th rowspan="2" align="left" width="176">Model</th>
       <th colspan="3" align="center">ML-1M</th>
       <th colspan="3" align="center">Amazon-Book</th>
     </tr>
     <tr>
-      <th align="center">AUC</th><th align="center">UAUC</th><th align="center">NDCG</th><th align="center">AUC</th><th align="center">UAUC</th><th align="center">NDCG</th>
+      <th align="center" width="110">AUC</th><th align="center" width="110">UAUC</th><th align="center" width="110">NDCG</th><th align="center" width="110">AUC</th><th align="center" width="110">UAUC</th><th align="center" width="110">NDCG</th>
     </tr>
   </thead>
   <tbody>
